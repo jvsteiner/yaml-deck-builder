@@ -1,0 +1,13 @@
+{
+  "name": "yaml-deck-builder",
+  "owner": {
+    "name": "Jamie Steiner"
+  },
+  "plugins": [
+    {
+      "name": "yaml-deck-builder",
+      "source": "./plugins/yaml-deck-builder",
+      "description": "Build polished PowerPoint decks by separating content (YAML) from presentation (a custom pptxgenjs JavaScript generator). Ideal for decks you'll iterate on across multiple rounds of feedback."
+    }
+  ]
+}

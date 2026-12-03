@@ -1,0 +1,17 @@
+{
+  "name": "yaml-deck-builder",
+  "version": "0.1.0",
+  "description": "Build polished PowerPoint decks by separating content (YAML) from presentation (a custom pptxgenjs JavaScript generator). Ideal for decks you'll iterate on across multiple rounds of feedback.",
+  "author": {
+    "name": "Jamie Steiner"
+  },
+  "keywords": [
+    "pptx",
+    "powerpoint",
+    "presentation",
+    "deck",
+    "yaml",
+    "pptxgenjs"
+  ],
+  "skills": "./skills/"
+}

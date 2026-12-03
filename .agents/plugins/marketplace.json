@@ -1,0 +1,20 @@
+{
+  "name": "yaml-deck-builder",
+  "interface": {
+    "displayName": "YAML Deck Builder"
+  },
+  "plugins": [
+    {
+      "name": "yaml-deck-builder",
+      "source": {
+        "source": "local",
+        "path": "./plugins/yaml-deck-builder"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
